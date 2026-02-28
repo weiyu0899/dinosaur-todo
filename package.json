@@ -1,0 +1,20 @@
+{
+  "name": "小恐龙的任务清单",
+  "version": "1.0.0",
+  "description": "儿童待办事项应用",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "todo",
+    "children",
+    "task-management"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
